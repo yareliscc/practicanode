@@ -1,3 +1,3 @@
 instalar nodemon.
 
-ejercicios de curso.
+ejercicios de curso de NODE.js.
